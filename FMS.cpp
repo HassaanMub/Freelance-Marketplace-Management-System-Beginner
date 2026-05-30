@@ -68,7 +68,7 @@ public:
         cout << "ID: " << id << endl;
         cout << "Company: " << company << endl;
         if (hasProject) {
-            cout << "Project:\n";
+            cout << "Project;\n";
             project.showProject();
         } else {
             cout << "Project: (None)\n";

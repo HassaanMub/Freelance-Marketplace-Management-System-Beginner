@@ -1,0 +1,24 @@
+Name: CL1
+ID: 1
+Company: Org1
+Has Project: 1
+Project Title: FullStack Web Dev
+Project Budget: 2250
+Project Description: Create a FullStack E-Commerce Website
+------------
+Name: CL2
+ID: 2
+Company: Org2
+Has Project: 1
+Project Title: Data Entry
+Project Budget: 10
+Project Description: Data Entry in Excel
+------------
+Name: CL3
+ID: 3
+Company: Org3
+Has Project: 1
+Project Title: Reel Editing
+Project Budget: 75
+Project Description: Edit Reels for Youtube, Instagram, Tiktok
+------------

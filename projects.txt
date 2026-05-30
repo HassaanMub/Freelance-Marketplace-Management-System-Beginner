@@ -1,0 +1,12 @@
+Title: FullStack Web Dev
+Budget: 2250
+Description: Create a FullStack E-Commerce Website
+------------
+Title: Logo Design
+Budget: 30
+Description: Logo Design for a Restaurant
+------------
+Title: Python Hash Cracker
+Budget: 20
+Description: Create a Python Hash Cracker Project
+------------
